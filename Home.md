@@ -3,7 +3,7 @@
 ## Testing
 
 Can install from test branch via 
-`curl -L http://install-test.pivpn.io | bash`
+`curl -L http://install-test.pivpn.io | TESTING=1 bash`
 
 ## DynDns
 
