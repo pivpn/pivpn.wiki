@@ -26,6 +26,8 @@ password='password'
 mydyn.domain.com
 ```
 
+If you use a namecheap domain your ddclient setup can be found [here](https://www.namecheap.com/support/knowledgebase/article.aspx/583/11/how-do-i-configure-ddclient).
+
 ## OpenVPN Technical Information
 
 ### Info on TLS
