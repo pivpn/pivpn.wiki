@@ -53,3 +53,7 @@ If I wanted to specify ciphers, this is the list I'd use (I think):
 `TLS-DHE-RSA-WITH-AES-256-CBC-SHA256`
 `TLS-DHE-RSA-WITH-AES-128-GCM-SHA256`
 `TLS-DHE-RSA-WITH-AES-128-CBC-SHA256`
+
+## Further Help
+
+Trouble connecting over mobile data?  Try [this](https://github.com/pivpn/pivpn/issues/54)
