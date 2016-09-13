@@ -57,3 +57,5 @@ If I wanted to specify ciphers, this is the list I'd use (I think):
 ## Further Help
 
 Trouble connecting over mobile data?  Try [this](https://github.com/pivpn/pivpn/issues/54)
+
+Check any closed issues with the [information](https://github.com/pivpn/pivpn/issues?q=is%3Aissue+is%3Aclosed+label%3Ainformation) label!
