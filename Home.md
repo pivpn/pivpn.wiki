@@ -54,6 +54,10 @@ If I wanted to specify ciphers, this is the list I'd use (I think):
 `TLS-DHE-RSA-WITH-AES-128-GCM-SHA256`
 `TLS-DHE-RSA-WITH-AES-128-CBC-SHA256`
 
+## Tutorials
+
+Here is a decent [video tutorial](https://www.youtube.com/watch?v=pUBMcsvJfe4).  Note: I don't think you'd have to do anything with iptables as he shows.  This shows connecting with Windows client.  
+
 ## Further Help
 
 Trouble connecting over mobile data?  Try [this](https://github.com/pivpn/pivpn/issues/54)
