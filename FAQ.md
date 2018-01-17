@@ -21,6 +21,6 @@ If you set this and have your vpn clients use 192.168.1.2 (in my example) as the
 
 If you don't want your VPN clients to be able to access the internet simply comment the following line in `/etc/openvpn/server.con`
 
-````
+```
 push "redirect-gateway def1"
 ```
