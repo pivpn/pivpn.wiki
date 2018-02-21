@@ -24,3 +24,13 @@ If you don't want your VPN clients to be able to access the internet simply comm
 ```
 push "redirect-gateway def1"
 ```
+
+## How Can I Migrate my configs to another PiVPN Instance? 
+
+you can achieve that by copying your /etc/openvpn folder to your new Raspberry pi, one method that works is using scp. 
+
+Example: 
+```
+scp -pr /etc/openvpn/* root@192.168.101.124:/etc/
+
+```
