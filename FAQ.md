@@ -31,6 +31,6 @@ you can achieve that by copying your /etc/openvpn folder to your new Raspberry p
 
 Example: 
 ```
-scp -pr /etc/openvpn/* root@192.168.101.124:/etc/
+scp -pr /etc/openvpn/ root@192.168.101.124:/etc/
 
 ```
