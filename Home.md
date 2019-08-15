@@ -4,6 +4,7 @@
 
 Can install from test branch via 
 ~~`curl -L http://install-test.pivpn.io | TESTING=1 bash`~~
+
 `curl -L https://raw.githubusercontent.com/pivpn/pivpn/test/auto_install/install.sh | TESTING= bash`
 
 ## Updating OpenVPN to newer version
