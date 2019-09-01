@@ -3,9 +3,12 @@
 ## Testing
 
 Can install from test branch via 
-~~`curl -L http://install-test.pivpn.io | TESTING=1 bash`~~
 
 `curl -L https://raw.githubusercontent.com/pivpn/pivpn/test/auto_install/install.sh | TESTING= bash`
+
+## Latest changes into master branch? 
+
+to know what has changed in the master branch read: https://github.com/pivpn/pivpn/blob/master/LatestUpdate.md
 
 ## Updating OpenVPN to newer version
 
