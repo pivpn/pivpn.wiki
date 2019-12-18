@@ -24,6 +24,8 @@ Note your listen-address may just contain 127.0.0.1, the next IP should be the l
 
 If you set this and have your vpn clients use 192.168.1.2 (in my example) as their DNS then you will get ad blocking over your VPN connections.
 
+More Detailed setp-by-step read: https://github.com/pivpn/pivpn/issues/885
+
 
 ## Allow Clients to connect but block their access to the internet
 
