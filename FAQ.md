@@ -1,7 +1,7 @@
 # FAQ (Frequently Asked Questions)
 ## What boards/OSes does PiVPN support?
 PiVPN runs at least on the following boards:
-* Raspberry Pi 1/2/3 running Raspbian Jessie, Raspbian Jessie Lite.
+* Raspberry Pi 1/2/3/4 running Raspbian Strech, Raspbian Buster Lite.
 * All SBC's running DietPi. This is currently: Raspberry Pi's (all models), Odroid C1, Odroid C2 (arm64), Odroid XU3/4, Pine A64, NanoPi NEO, NanoPi NEO Air, NanoPi M1, NanoPi M2/T2, NanoPi M3/T3, Banana Pi Pro Banana Pi M2+, OrangePi PC and OrangePi One
 * Most servers running a Debian or Ubuntu based distro.
 
