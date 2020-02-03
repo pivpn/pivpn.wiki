@@ -5,7 +5,7 @@
 - [WireGuard](https://github.com/pivpn/pivpn/wiki/WireGuard)
 - [OpenVPN](https://github.com/pivpn/pivpn/wiki/OpenVPN)
 
-## How do I diagnose port forwarding?
+## How do I troubleshoot connection issues?
 
 ### Preliminary checks
 
