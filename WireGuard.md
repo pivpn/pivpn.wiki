@@ -34,7 +34,7 @@ Replace the following line in your client configuration: `AllowedIPs = 0.0.0.0/0
 
 ## How do I upgrade WireGuard to the latest version?
 
-Run `pivpn -wg` and follow the instructions. If you have a Raspberry Pi 2 or later you don't really need to do this since WireGuard will be upgraded via the package manager (APT).
+Run `pivpn -wg` and follow the instructions. If you installed PiVPN on or after March 17th 2020 you don't really need to do this since WireGuard will be upgraded via the package manager (APT).
 
 ## How Can I Migrate my configs to another PiVPN Instance? 
 
