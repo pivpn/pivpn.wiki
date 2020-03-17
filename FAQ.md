@@ -54,9 +54,7 @@ IPv4addr=192.168.23.211/24    <--- IP address of the Raspberry Pi at the time of
 IPv4gw=192.168.23.1           <--- Gateway IP, which you will type into a web browser to open
                                    the management interface
 
-pivpnPROTO=udp                <--- Protocol you need to use in the port forwarding entry (if
-                                   you are using WireGuard, then you won’t see this line. In
-                                   such a case, the protocol is always udp)
+pivpnPROTO=udp                <--- Protocol you need to use in the port forwarding entry
 
 pivpnPORT=1194                <--- Port you need to forward
 
