@@ -42,7 +42,7 @@ udp_tunnel             16384  1 wireguard
 
 ***
 
-- Acquire the installation settings using `cat /etc/pivpn/setupVars.conf`.
+- Acquire the installation settings using `cat /etc/pivpn/wireguard/setupVars.conf` if using WireGuard or `cat /etc/pivpn/openvpn/setupVars.conf` if using OpenVPN.
 
 ```
 [...]
