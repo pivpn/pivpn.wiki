@@ -17,7 +17,7 @@ New clients you generate will use Pi-hole but you need to manually edit existing
 4. Save the file and connect again
 
 ## How do I change the public IP/DNS name of the PiVPN after the install?
-1. Edit the PiVPN configuration with `sudo nano /etc/pivpn/setupVars.conf`
+1. Edit the PiVPN configuration with `sudo nano /etc/pivpn/wireguard/setupVars.conf`
 2. Update the `pivpnHOST=[...]` line
 3. Save and exit
 
