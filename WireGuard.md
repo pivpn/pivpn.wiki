@@ -17,6 +17,20 @@ just remove it and generate a new one.
 ## `pivpn list`
 If you add more than a few clients, this gives you a nice list of their names and associated keys.
 
+# Importing Profiles on Client Machines
+
+## Windows
+
+Use a program like WinSCP or Cyberduck. Note that you may need administrator permission to move files to some folders on your Windows machine, so if you have trouble transferring the profile to a particular folder with your chosen file transfer program, try moving it to your desktop.
+
+## Mac/Linux
+
+Open the Terminal app and copy the config from the Raspberry Pi using `scp pi-user@ip-of-your-raspberry:configs/whatever.conf`. The file will be downloaded in the current working directory, which usually is the home folder of your PC.
+
+## Android/iOS
+
+Just skip to _Connecting to the PiVPN server_ below.
+
 # Connecting to the PiVPN
 
 ## Windows/Mac
