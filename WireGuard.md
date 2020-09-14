@@ -1,5 +1,7 @@
 # Managing the PiVPN
 
+The commands described are just to get started, run `pivpn -h` to see the full list of options.
+
 ## `pivpn add`
 You will be prompted to enter a name for your client. Pick anything you like and hit 'enter'.
 The script will assemble the client .conf file and place it in the directory 'configs' within your
