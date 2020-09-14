@@ -1,5 +1,7 @@
 # Managing the PiVPN
 
+The commands described are just to get started, run `pivpn -h` to see the full list of options.
+
 ## `pivpn add`
 You will be prompted to enter a name for your client. Pick anything you like and hit 'enter'.
 You will be asked to enter a pass phrase for the client key; make sure it's one you'll remember.
