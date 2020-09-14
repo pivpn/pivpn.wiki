@@ -29,7 +29,7 @@ Open the Terminal app and copy the config from the Raspberry Pi using `scp pi-us
 
 ## Android/iOS
 
-Just skip to _Connecting to the PiVPN server_ below.
+Just skip to _Connecting to the PiVPN_ below.
 
 # Connecting to the PiVPN
 
