@@ -127,3 +127,31 @@ Example:
 192.168.1.4   CatPC
 192.168.1.5   DogPC
 ```
+
+## How to I fix a broken WireGuard update?
+
+On Raspbian, from time to time, it may happen that an update of the WireGuard module goes wrong. In that case, after a reboot, PiVPN will stop working. You can see the details by running `systemctl status wg-quick@wg0`:
+
+```
+$ systemctl status wg-quick@wg0
+[...]
+Dec 24 11:10:46 raspberrypi systemd[1]: Starting WireGuard via wg-quick(8) for wg0...
+Dec 24 11:10:47 raspberrypi wg-quick[3573]: [#] ip link add wg0 type wireguard
+Dec 24 11:10:47 raspberrypi wg-quick[3573]: Error: Unknown device type.
+Dec 24 11:10:47 raspberrypi wg-quick[3573]: Unable to access interface: Protocol not supported
+Dec 24 11:10:47 raspberrypi wg-quick[3573]: [#] ip link delete dev wg0
+Dec 24 11:10:47 raspberrypi wg-quick[3573]: Cannot find device "wg0"
+Dec 24 11:10:47 raspberrypi systemd[1]: wg-quick@wg0.service: Main process exited, code=exited, status=1/FAILURE
+Dec 24 11:10:47 raspberrypi systemd[1]: wg-quick@wg0.service: Failed with result 'exit-code'.
+Dec 24 11:10:47 raspberrypi systemd[1]: Failed to start WireGuard via wg-quick(8) for wg0.
+```
+
+To fix this we need to reinstall the latest kernel and kernel header, and recompile the WireGuard module.
+
+**Important! Avoid using `rpi-update` if you plan to run WireGuard. `rpi-update` installs development kernel that don't always come with matching kernel headers, which are required to successfully compile the module.**
+
+- Reinstall latest kernel and kernel headers: `sudo apt install --reinstall raspberrypi-kernel raspberrypi-kernel-headers`.
+- Reboot into the new kernel: `sudo reboot`.
+- Recompile WireGuard kernel module: `sudo dpkg-reconfigure wireguard-dkms`.
+- Restart WireGuard (you should get no output): `sudo systemctl restart wg-quick@wg0`.
+- Run `pivpn -d` and verify that all checks are [OK].
